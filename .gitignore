@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+uploads/
+backend/uploads/
+*.json
+!package*.json
+session_active.json
+
